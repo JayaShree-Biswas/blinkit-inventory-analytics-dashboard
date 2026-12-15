@@ -205,8 +205,8 @@ blinkit-inventory-analytics-dashboard/
 
 ## 13. Screenshots
 
-![Dashboard](Screenshort/dashboard.png)
-![Pivot Analysis](Screenshort/pivot-analysis.png)
+![Dashboard](https://github.com/JayaShree-Biswas/blinkit-inventory-analytics-dashboard/blob/main/Screenshot/dashboard.png)
+![Pivot Analysis]()
 ![Chotu Assistant](https://github.com/JayaShree-Biswas/blinkit-inventory-analytics-dashboard/blob/main/Screenshot/chotu-assistant.png)
 
 ---
